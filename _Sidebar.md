@@ -2,7 +2,7 @@
 
 ## [(一)为什么使用biblatex？](https://github.com/hushidong/biblatex-gb7714-2015/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BD%BF%E7%94%A8biblatex)
 
-## (二)biblatex-gb7714-2015是个什么包？
+## [(二)biblatex-gb7714-2015是个什么包？](https://github.com/hushidong/biblatex-gb7714-2015/wiki/biblatex-gb7714-2015%E6%98%AF%E4%B8%AA%E4%BB%80%E4%B9%88%E5%8C%85%EF%BC%9F)
 
 ## (三)什么是GB/T 7714-2015标准？
 
