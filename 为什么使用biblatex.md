@@ -2,11 +2,11 @@ biblatex生成参考文献有其优越性。笔者从最初开始学习latex时�
 
 * 使用简单。样式随宏包加载，参考文献源bib文件利用addbibresource加载，打印文献表利用printbibliography命令可以在文档任意位置打印。参考文献只需三步编译，第一遍xelatex，第二遍biber，第三遍xelatex，当然如果需要反向超链接，除设置backref 选项外，还需要第四遍xelatex。例\ref{eg:compile:cmd} 给出编译命令，其中xelatex命令也可以用mklatex -xelatex 代替，--synctex=-1选项也可以是-synctex=1。
 
-    %使用biblatex宏包的文档编译命令
-    xelatex --synctex=-1 jobname.tex
-    biber jobname
-    xelatex --synctex=-1 jobname.tex
-    xelatex --synctex=-1 jobname.tex
+	%使用biblatex宏包的文档编译命令
+	xelatex --synctex=-1 jobname.tex
+	biber jobname
+	xelatex --synctex=-1 jobname.tex
+	xelatex --synctex=-1 jobname.tex
 
 * 划分自由。利用biblatex宏包可以在一个文档中生成任意数量的参考文献表，而不需要用include把分档划分成不同的文件来生成分章参考文献。利用refsection 和refsegment可以很方便地划分参考文献节，甚至还可以嵌套使用。
 
