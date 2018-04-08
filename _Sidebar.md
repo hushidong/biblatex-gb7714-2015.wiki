@@ -10,9 +10,9 @@
 
 ## [(一)怎么利用biblatex在latex文档中生成参考文献表？](https://github.com/hushidong/biblatex-gb7714-2015/wiki/%E6%80%8E%E4%B9%88%E5%88%A9%E7%94%A8biblatex%E5%9C%A8latex%E6%96%87%E6%A1%A3%E4%B8%AD%E7%94%9F%E6%88%90%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE%E8%A1%A8%EF%BC%9F)
 
-## [(二)如何准备bib文件](https://github.com/hushidong/biblatex-gb7714-2015/wiki/%E5%A6%82%E4%BD%95%E5%87%86%E5%A4%87bib%E6%96%87%E4%BB%B6)
+## [(二)如何准备bib文件？](https://github.com/hushidong/biblatex-gb7714-2015/wiki/%E5%A6%82%E4%BD%95%E5%87%86%E5%A4%87bib%E6%96%87%E4%BB%B6%EF%BC%9F)
 
-## [(三)如何加载gb7714 2015样式](https://github.com/hushidong/biblatex-gb7714-2015/wiki/%E5%A6%82%E4%BD%95%E5%8A%A0%E8%BD%BDgb7714-2015%E6%A0%B7%E5%BC%8F)
+## [(三)如何加载gb7714 2015样式？](https://github.com/hushidong/biblatex-gb7714-2015/wiki/%E5%A6%82%E4%BD%95%E5%8A%A0%E8%BD%BDgb7714-2015%E6%A0%B7%E5%BC%8F%EF%BC%9F)
 
 ## [(四)如何引用参考文献？](https://github.com/hushidong/biblatex-gb7714-2015/wiki/%E5%A6%82%E4%BD%95%E5%BC%95%E7%94%A8%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE%EF%BC%9F)
 
