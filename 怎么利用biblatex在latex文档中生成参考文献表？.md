@@ -3,8 +3,21 @@
 简单来说，Latex 生成参考文献(或者说Latex写作，因为参考文献问题贯穿写作始终)有几个必要的条件:
 
 1. 有Latex 源文档，且文档中有支持参考文献生成的宏包设置，有参考文献引用命令，有参考文献表打印命令。
-2. 有参考文献信息源，如bibtex格式的参考文献数据文件即bib文件
-3. 有编译的环境，比如texlive或者miktex等。
+1. 有参考文献信息源，如bibtex格式的参考文献数据文件即bib文件
+1. 有编译的环境，比如texlive或者miktex等。
 
 有了这些就有了基础，通过编译即可生成pdf文档，就可以生成文献表。
+
+编译共三个步骤:
+1. xelatex jobname.TEX 
+
+这一步先由latex完成编译，产生一些辅助文件，比如biblatex需要用的jobname.bcf文件
+
+1. biber jobname
+
+这一步由biblatex后端程序biber对参考文献信息进行编译，生成jobname.bbl文件
+
+1. xelatex jobname.TEX 
+
+这一步中latex完成对所有信息的整合生成最后的pdf文档
 
