@@ -23,4 +23,30 @@
 
 ### 2. 参考文献中各个部分的信息如标题等与biblatex中保存这些信息的域是怎么个对应关系？
 
+  GB/T 7714-2015中的文献著录项目 |  biblatex中的域
+  :-----------------------------:|:---------------:
+  责任者 | author
+  题名 | title
+  译者 | translator
+  版本(主要用于出版物) | edition
+  版本(主要用于软件和手册) | version
+  出版地 | location/address
+  出版者 | publisher
+  出版者(大学和研究所) | institution/school
+  出版者(会议主办方、手册和电子资源出品方) | organization
+  日期 | date
+  日期(不可解析的日期) | year
+  页码 | pages
+  析出文献来源的责任者 | bookauthor
+  析出文献来源的标题 | booktitle
+  连续出版物题名(期刊名) | journal/journaltitle
+  期刊的卷 | volume
+  期刊的期/专利号等 | number
+  获取和访问路径 | url
+  引用日期 | urldate
+  数字对象标识符 | doi
+  杂项 | note
+  文献类型载体标识符 | usera
+
+
 
