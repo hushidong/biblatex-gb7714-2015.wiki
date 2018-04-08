@@ -1,3 +1,4 @@
+<style>h2,p{margin-left:2em}</style>
 欢迎来到 biblatex-gb7714-2015 包的WIKI!
 
 # 一、项目简介
