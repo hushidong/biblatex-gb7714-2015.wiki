@@ -9,15 +9,16 @@
 有了这些就有了基础，通过编译即可生成pdf文档，就可以生成文献表。
 
 编译共三个步骤:
-*xelatex jobname.TEX 
+
+* xelatex jobname.TEX 
 
 这一步先由latex完成编译，产生一些辅助文件，比如biblatex需要用的jobname.bcf文件
 
-*biber jobname
+* biber jobname
 
 这一步由biblatex后端程序biber对参考文献信息进行编译，生成jobname.bbl文件
 
-*xelatex jobname.TEX 
+* xelatex jobname.TEX 
 
 这一步中latex完成对所有信息的整合生成最后的pdf文档
 
