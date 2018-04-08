@@ -1,4 +1,4 @@
-Welcome to the biblatex-gb7714-2015 wiki!
+欢迎来到 biblatex-gb7714-2015 包的WIKI!
 
 # 一、项目简介
 
