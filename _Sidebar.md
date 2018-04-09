@@ -22,4 +22,4 @@
     
 ## [(七)怎么生成双语对照的参考文献表？](https://github.com/hushidong/biblatex-gb7714-2015/wiki/%E6%80%8E%E4%B9%88%E7%94%9F%E6%88%90%E5%8F%8C%E8%AF%AD%E5%AF%B9%E7%85%A7%E7%9A%84%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE%E8%A1%A8%EF%BC%9F)
 
-## [&emsp;&emsp;(八)如何对文献表中的参考文献进行排序？](https://github.com/hushidong/biblatex-gb7714-2015/wiki/%E5%A6%82%E4%BD%95%E5%AF%B9%E6%96%87%E7%8C%AE%E8%A1%A8%E4%B8%AD%E7%9A%84%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE%E8%BF%9B%E8%A1%8C%E6%8E%92%E5%BA%8F%3F)
+## [(八)如何对文献表中的参考文献进行排序？](https://github.com/hushidong/biblatex-gb7714-2015/wiki/%E5%A6%82%E4%BD%95%E5%AF%B9%E6%96%87%E7%8C%AE%E8%A1%A8%E4%B8%AD%E7%9A%84%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE%E8%BF%9B%E8%A1%8C%E6%8E%92%E5%BA%8F%3F)
