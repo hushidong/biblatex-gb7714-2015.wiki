@@ -21,3 +21,5 @@
 ## [(六)如何调整文献表的标题、字体、行距等格式？](https://github.com/hushidong/biblatex-gb7714-2015/wiki/%E5%A6%82%E4%BD%95%E8%B0%83%E6%95%B4%E6%96%87%E7%8C%AE%E8%A1%A8%E7%9A%84%E6%A0%87%E9%A2%98%E3%80%81%E5%AD%97%E4%BD%93%E3%80%81%E8%A1%8C%E8%B7%9D%E7%AD%89%E6%A0%BC%E5%BC%8F%EF%BC%9F)
     
 ## [(七)怎么生成双语对照的参考文献表？](https://github.com/hushidong/biblatex-gb7714-2015/wiki/%E6%80%8E%E4%B9%88%E7%94%9F%E6%88%90%E5%8F%8C%E8%AF%AD%E5%AF%B9%E7%85%A7%E7%9A%84%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE%E8%A1%A8%EF%BC%9F)
+
+## [&emsp;&emsp;(八)如何对文献表中的参考文献进行排序？](https://github.com/hushidong/biblatex-gb7714-2015/wiki/%E5%A6%82%E4%BD%95%E5%AF%B9%E6%96%87%E7%8C%AE%E8%A1%A8%E4%B8%AD%E7%9A%84%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE%E8%BF%9B%E8%A1%8C%E6%8E%92%E5%BA%8F%3F)
