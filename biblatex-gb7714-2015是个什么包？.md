@@ -7,7 +7,7 @@ biblatex-gb7714-2015宏包(准确的说是参考文献样式包)提供了符合�
 
 1. 兼容性
 
-自biblatex-gb7714-2015宏包发布以来，一直秉承兼容各版本biblatex的原则，可与所有biblatex 2.8(texlive) 以上版本配合使用。并解决在不同文档类特别是beamer类中使用问题。
+自biblatex-gb7714-2015宏包发布以来，一直秉承兼容各版本biblatex的原则，可与所有biblatex 2.8(texlive2014) 以上版本配合使用。并解决在不同文档类特别是beamer类中使用问题。
 
 2. 易用性
 
