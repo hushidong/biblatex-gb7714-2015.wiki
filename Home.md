@@ -1,5 +1,12 @@
 欢迎来到 biblatex-gb7714-2015 包的WIKI!
 
+介绍事物有两种方式，一种采用直接的描述，第二种采用问答形式，以强化关键内容。这里采用问答式方式组织内容。
+更详细的说明请参考: 
+
+* [符合GB/T 7714-2015标准的biblatex参考文献样式](https://github.com/hushidong/biblatex-gb7714-2015/blob/master/biblatex-gb7714-2015.pdf)
+
+* [LaTeX 文档参考文献的biblatex解决方案](https://github.com/hushidong/biblatex-solution-to-latex-bibliography/blob/master/biblatex-solution-to-latex-bibliography.pdf)
+
 # 一、项目简介
 
 ## [&emsp;&emsp;(一)为什么使用biblatex？](https://github.com/hushidong/biblatex-gb7714-2015/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BD%BF%E7%94%A8biblatex)
