@@ -11,7 +11,7 @@ biblatex-gb7714-2015宏包(准确的说是参考文献样式包)提供了符合�
 
 2. 易用性
 
-从biblatex-gb7714-2015宏包设计的最开始就遵守尽可能让用户减少对于bib文件准备等方面的关注，用户可以很简单的输入或者从网络上下载(如百度学术、zotero等)参考文献信息使用，而不需要因为参考文献包的要求而特别地去修改增添参考文件信息，如参考文献类型和载体标识、语言等。并为用户提供全面、详实的说明，包括[WIKI](https://github.com/hushidong/biblatex-gb7714-2015/wiki)，[符合GB/T 7714-2015标准的biblatex参考文献样式](https://github.com/hushidong/biblatex-gb7714-2015/blob/master/biblatex-gb7714-2015.pdf)，[LaTeX 文档参考文献的biblatex解决方案](https://github.com/hushidong/biblatex-solution-to-latex-bibliography/blob/master/biblatex-solution-to-latex-bibliography.pdf)等以帮助用户更好的入门。
+从biblatex-gb7714-2015宏包设计的最开始就遵守尽可能让用户减少对于bib文件准备等方面的关注，用户可以很简单的输入或者从网络上下载(如百度学术、zotero等)参考文献信息然后直接使用，而不需要因为参考文献包的要求而特别地去修改增添参考文件信息，如参考文献类型和载体标识、语言等。并为用户提供全面、详实的说明，包括[WIKI](https://github.com/hushidong/biblatex-gb7714-2015/wiki)，[符合GB/T 7714-2015标准的biblatex参考文献样式](https://github.com/hushidong/biblatex-gb7714-2015/blob/master/biblatex-gb7714-2015.pdf)，[LaTeX 文档参考文献的biblatex解决方案](https://github.com/hushidong/biblatex-solution-to-latex-bibliography/blob/master/biblatex-solution-to-latex-bibliography.pdf)等以帮助用户更好的入门。
 
 3. 灵活性
 
